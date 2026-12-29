@@ -1,0 +1,19 @@
+KATLANIR FOTOGRAF KUPU - BASKI AYARLARI (PETG)
+
+Dosya adinin basindaki x sayisi o parcadan kac tane basilacagini gosterir. Toplam 44 parca.
+STL'ler dogru yonde yatirilmis geliyor, cevirme.
+
+Kutu parcalari (Taban, Yan, On, Arka duvar): 5 duvar, %35 dolgu, desteksiz
+Kapak: 5 duvar, %60 dolgu, desteksiz
+Cerceveler (Fotograf_cercevesi_1, _2, Son_cerceve): 4 duvar, %40 dolgu, destek ACIK (yalniz mentese altlarinda, fotograf yuvasinin icine koyma), brim ACIK
+Pimler ve Fiyonk_kamasi: 4 duvar, %100 dolgu, desteksiz
+Kurdeleler: 3 duvar, %100 dolgu, desteksiz
+Fiyonk: 5 duvar, %40 dolgu, desteksiz
+Katman: 0,2 mm
+
+ONCE DENE: 1 x Fotograf_cercevesi_1 + 1 x Fotograf_cercevesi_2 + 1 x Kisa_pim.
+ZINCIR SIRASI: on duvar, sonra 1, 2, 1, 2 ... 1, en sonda Son_cerceve. Tirnak acikligi fotograf tarafindaysa 1, arkadaysa 2 numaradir. Ayri ayri bas, karistirma. Sira karisirsa pim tam oturmaz.
+Uzun pimler yan duvarlarin (2) ve kapagin (1) mentesesine, kisa pimler digerlerine girer.
+PIM TAKMA: basligin yuvarlak tarafi halkadaki acikliga baksin, ters takilirsa oturmaz.
+PIM CIKARMA: tirnagini acikliktan basligin altina sok, pimi disari cek. Uzun pimlerde once on ve arka duvari yariya kadar kaldir.
+Pimin basligi disarida kalirsa kapali halkanin dibindeki plastik kirintisini temizle.
