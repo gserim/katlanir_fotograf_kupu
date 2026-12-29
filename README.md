@@ -4,7 +4,7 @@ Katlandığında kurdeleli bir hediye kutusu görünümünde olan, açıldığı
 
 | Kapalı Hediye Kutusu Formu | Açık / Akordeon Zincir Formu |
 | :---: | :---: |
-| ![Kapalı Küp](resimler/kapali_kup.jpg) | ![Açık Küp](resimler/acik_kup.jpg) |
+| ![Kapalı Küp](resimler/kapali_kup.jpeg) | ![Açık Küp](resimler/acik_kup.jpeg) |
 
 ---
 
